@@ -8,16 +8,19 @@
 
 1. 설치
     1-1. Express 설치
-
+    ```
     npm install express
-    
-    1-2. express-react-views 설치
+    ```
 
+    1-2. express-react-views 설치
+    ```
     npm install express-react-views
+    ```
 
     1-3. react, react-dom 설치
-
+    ```
     npm install react react-dom
+    ```
 
 2. server 설정
     2-1. server폴더 생성
