@@ -108,9 +108,9 @@
 
 server 
 <br>
-   └ Controller
+>└ Controller
 <br>
-      └ homeController.js
+>>└ homeController.js
 <br>
      └ Router
 <br>
