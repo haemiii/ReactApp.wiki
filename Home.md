@@ -23,6 +23,7 @@
     <h5>2-2. server.js 생성 후 설정</h5>
     
     import express from "express";
+    import react_view from "express-react-views";
     
     const app = express(); //서버 구축
     const PORT = 4000;
@@ -66,5 +67,46 @@
     app.set("views", __dirname + "/views");
     app.set("view engine", "jsx");
     app.engine("jsx", react_view.createEngine());
+   
+    app.use("/", homeRouter); //라우터 생성
 
     app.listen(PORT, () => console.log(`Hi! This is ${PORT} port!`));
+
+  <h3>3. views 폴더 생성(server 폴더 안)</h3>
+    <h5>3-1. index.jsx(react) 파일 생성(views 폴더 안)</h5>
+
+  <h3>4. Router 폴더 생성(server 폴더 안)</h3>
+    <h5>4-1. / ,/login router 생성</h5>
+
+    import express from "express";
+    import { home, login } from "../Controller/homeController.js";
+    const homeRouter = express.Router();
+
+    homeRouter.get("/", home);
+    homeRouter.get("/login", login);
+
+    export default homeRouter;
+
+
+  <h3>5. Controller 폴더 생성(server 폴더 안)</h3>
+    <h5>5-1. home, login 컨트롤러 생성 생성</h5>
+
+    export const home = (req, res) => {
+      res.render("index", { name: "John" }); //views 파일 안의 index.jsx 렌더링
+    };
+    export const login = (req, res) => {
+      res.render("login", { name: "John" });
+    };
+
+
+
+*파일 구조
+   server 
+   └ Controller
+      └ homeController.js
+   └ Router
+      └ homeRouter.js
+   └ views
+      └ index.jsx
+   └ server.js        
+     
