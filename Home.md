@@ -1,26 +1,26 @@
 ## 20220117 공부 내용
 *React/Express
 
-  +0. package.json 설정
+0. package.json 설정
 
-     npm init
+    npm init
 
-  +1. 설치
-    +1-1. Express 설치
+1. 설치
+  1-1. Express 설치
 
     npm install express
     
-    +1-2. express-react-views 설치
+  1-2. express-react-views 설치
 
     npm install express-react-views
 
-  <h5>1-3. react, react-dom 설치</h5>
+  1-3. react, react-dom 설치
 
     npm install react react-dom
 
-  <h3>2. server 설정</h3>
-    <h5>2-1. server폴더 생성 </h5>
-    <h5>2-2. server.js 생성 후 설정</h5>
+2. server 설정
+    2-1. server폴더 생성
+    2-2. server.js 생성 후 설정
     
     import express from "express";
     import react_view from "express-react-views";
