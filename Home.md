@@ -1,11 +1,11 @@
 ## 20220117 공부 내용
 *React/Express
 
-  <h3>0. package.json 설정</h4>
+  <h4>0. package.json 설정</h4>
 
      npm init
 
-  <h3>1. 설치</h4>
+  <h4>1. 설치</h4>
     <h5>1-1. Express 설치</h5>
 
     npm install express
@@ -18,7 +18,7 @@
 
     npm install react react-dom
 
-  <h3>2. server 설정</h4>
+  <h4>2. server 설정</h4>
     <h5>2-1. server폴더 생성 </h5>
     <h5>2-2. server.js 생성 후 설정</h5>
     
