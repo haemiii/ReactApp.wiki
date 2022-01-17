@@ -6,7 +6,7 @@
      npm init
 
   <h4>1. 설치</h4>
-    <h5>1-1. Express 설치</h5>
+      <h5>1-1. Express 설치</h5>
 
     npm install express
     
