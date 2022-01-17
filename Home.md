@@ -20,7 +20,7 @@
 
 <h4>2. server 설정</h4>
   <h5>2-1. server폴더 생성 </h5>
-  <h5>2-2. server.js 생성</h5>
+  <h5>2-2. server.js 생성 후 설정</h5>
     
     import express from "express";
     
@@ -32,4 +32,11 @@
     app.engine("jsx", react_view.createEngine());
     
     app.listen(PORT , ()=>console.log(`Hi! This is ${PORT} port!`);
+
+
+   -> 오류 발생!
+    
+    app.set("views", __dirname + "/views");
+                 ^
+    ReferenceError: __dirname is not defined in ES module scope
 
