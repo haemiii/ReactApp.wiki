@@ -24,6 +24,7 @@
     
     import express from "express";
     import react_view from "express-react-views";
+    import homeRouter from "./Router/homeRouter.js";
     
     const app = express(); //서버 구축
     const PORT = 4000;
@@ -32,6 +33,8 @@
     app.set("view engine", "jsx");
     app.engine("jsx", react_view.createEngine());
     
+    app.use("/", homeRouter); //라우터 생성(use 사용 : middleware 역할)
+
     app.listen(PORT , ()=>console.log(`Hi! This is ${PORT} port!`);
 
 
@@ -53,7 +56,8 @@
         
     import express from "express";
     import react_view from "express-react-views";
-    
+    import homeRouter from "./Router/homeRouter.js";
+
     import path from "path";
     import { fileURLToPath } from "url";
 
@@ -68,7 +72,7 @@
     app.set("view engine", "jsx");
     app.engine("jsx", react_view.createEngine());
    
-    app.use("/", homeRouter); //라우터 생성
+    app.use("/", homeRouter);
 
     app.listen(PORT, () => console.log(`Hi! This is ${PORT} port!`));
 
@@ -103,10 +107,10 @@
 *파일 구조
 
    server 
-   └ Controller
-      └ homeController.js
-   └ Router
-      └ homeRouter.js
+   -> Controller
+      -> homeController.js
+   -> Router
+      -> homeRouter.js
    └ views
       └ index.jsx
    └ server.js        
