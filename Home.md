@@ -14,7 +14,7 @@
 
     npm install express-react-views
 
-     <h5>1-3. react, react-dom 설치</h5>
+    <h5>1-3. react, react-dom 설치</h5>
 
     npm install react react-dom
 
