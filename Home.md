@@ -106,11 +106,11 @@
 
 *파일 구조
 
-   server 
+    server 
 <br>
-     └ Controller
+        └ Controller
 <br>
-        └ homeController.js
+            └ homeController.js
 <br>
      └ Router
 <br>
