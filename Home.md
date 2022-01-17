@@ -2,8 +2,9 @@
 *React/Express
 
 0. package.json 설정
-
+    ```
     npm init
+    ```
 
 1. 설치
     1-1. Express 설치
