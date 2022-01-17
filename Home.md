@@ -48,7 +48,7 @@
     const __filename = fileURLToPath(import.meta.url);
     const __dirname = path.dirname(__filename);
 
-     <h5>2-3. 오류 수정 후 server.js</h5>
+   <h5>2-3. 오류 수정 후 server.js</h5>
         
     import express from "express";
     import react_view from "express-react-views";
