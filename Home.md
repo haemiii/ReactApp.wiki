@@ -115,8 +115,7 @@ server
 
 > └ views
 >>└ index.jsx
-<br>
->>└ login.jsx
+  >>└ login.jsx
 
 > └ server.js        
      
