@@ -2,6 +2,6 @@
 *React/Express
 
   1. express 설치
-     '''
+     ```
       npm install express
-     '''
+     ```
