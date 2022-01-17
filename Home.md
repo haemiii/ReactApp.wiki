@@ -3,7 +3,7 @@
 
 <h4>0. package.json 설정</h4>
 
-   npm init
+     npm init
 
 <h4>1. 설치</h4>
   <h5>1-1. Express 설치</h5>
@@ -40,3 +40,31 @@
                  ^
     ReferenceError: __dirname is not defined in ES module scope
 
+   -> 해결 방법(추가 하기)
+    
+    import path from "path";
+    import { fileURLToPath } from "url";
+
+    const __filename = fileURLToPath(import.meta.url);
+    const __dirname = path.dirname(__filename);
+
+   <h5>2-3. 오류 수정 후 server.js</h5>
+        
+    import express from "express";
+    import react_view from "express-react-views";
+    
+    import path from "path";
+    import { fileURLToPath } from "url";
+
+    const __filename = fileURLToPath(import.meta.url);
+    const __dirname = path.dirname(__filename);
+
+    const PORT = 5000;
+
+    const app = express();
+
+    app.set("views", __dirname + "/views");
+    app.set("view engine", "jsx");
+    app.engine("jsx", react_view.createEngine());
+
+    app.listen(PORT, () => console.log(`Hi! This is ${PORT} port!`));
