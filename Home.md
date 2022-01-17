@@ -1,2 +1,2 @@
-[First day]
+[ First day.]
 #Hello!
