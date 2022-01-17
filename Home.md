@@ -110,15 +110,15 @@
 <br>
      └ Controller
 <br>
-      └ homeController.js
+        └ homeController.js
 <br>
-   └ Router
+     └ Router
 <br>
-      └ homeRouter.js
+        └ homeRouter.js
 <br>
-   └ views
+     └ views
 <br>
-      └ index.jsx
+        └ index.jsx
 <br>
-   └ server.js        
+     └ server.js        
      
