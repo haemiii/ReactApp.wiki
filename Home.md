@@ -107,8 +107,7 @@
 *파일 구조
 
 server 
-<br>
-> └ Controller
+> └Controller
 <br>
 >> └ homeController.js
 <br>
