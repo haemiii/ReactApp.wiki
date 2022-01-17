@@ -107,17 +107,14 @@
 *파일 구조
 
 server 
-> └Controller
-<br>
+> └ Controller
+
 >> └ homeController.js
-<br>
-     └ Router
-<br>
-        └ homeRouter.js
-<br>
-     └ views
-<br>
-        └ index.jsx
-<br>
-     └ server.js        
+> └ Router
+└ homeRouter.js
+
+> └ views
+   └ index.jsx
+
+> └ server.js        
      
