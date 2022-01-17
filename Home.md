@@ -108,13 +108,10 @@
 
 server 
 > └ Controller
-
->> └ homeController.js
+    >> └ homeController.js
 > └ Router
-└ homeRouter.js
-
+    >>└ homeRouter.js
 > └ views
-   └ index.jsx
-
+   >>└ index.jsx
 > └ server.js        
      
