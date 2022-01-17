@@ -1,16 +1,16 @@
 ## 20220117 공부 내용
 *React/Express
 
-  <h3>0. package.json 설정</h3>
+  +0. package.json 설정
 
      npm init
 
-  <h3>1. 설치</h3>
-  <h5>1-1. Express 설치</h5>
+  +1. 설치
+    +1-1. Express 설치
 
     npm install express
     
-  <h5>1-2. express-react-views 설치</h5>
+    +1-2. express-react-views 설치
 
     npm install express-react-views
 
