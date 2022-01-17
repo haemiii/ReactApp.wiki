@@ -24,9 +24,11 @@
     ```
 
 2. server 설정
+
     2-1. server폴더 생성
+
     2-2. server.js 생성 후 설정
-    
+    ```
     import express from "express";
     import react_view from "express-react-views";
     import homeRouter from "./Router/homeRouter.js";
@@ -41,24 +43,24 @@
     app.use("/", homeRouter); //라우터 생성(use 사용 : middleware 역할)
 
     app.listen(PORT , ()=>console.log(`Hi! This is ${PORT} port!`);
-
+    ```
 
    -> 오류 발생!
-    
+    ```
     app.set("views", __dirname + "/views");
                  ^
     ReferenceError: __dirname is not defined in ES module scope
-
+    ```
    -> 해결 방법(추가 하기)
-    
+    ```
     import path from "path";
     import { fileURLToPath } from "url";
 
     const __filename = fileURLToPath(import.meta.url);
     const __dirname = path.dirname(__filename);
-
+    ```
    <h5>2-3. 오류 수정 후 server.js</h5>
-        
+    ```    
     import express from "express";
     import react_view from "express-react-views";
     import homeRouter from "./Router/homeRouter.js";
@@ -80,13 +82,15 @@
     app.use("/", homeRouter);
 
     app.listen(PORT, () => console.log(`Hi! This is ${PORT} port!`));
+    ```
+3. views 폴더 생성
 
-  <h3>3. views 폴더 생성</h3>
-    <h5>3-1. index.jsx(react) 파일 생성(views 폴더 안)</h5>
+    3-1. index.jsx(react) 파일 생성(views 폴더 안)
 
-  <h3>4. Router 폴더 생성</h3>
-    <h5>4-1. / ,/login router 생성</h5>
+4. Router 폴더 생성
 
+    4-1. / ,/login router 생성
+    ```
     import express from "express";
     import { home, login } from "../Controller/homeController.js";
     const homeRouter = express.Router();
@@ -96,17 +100,18 @@
 
     export default homeRouter;
 
+    ```
+5. Controller 폴더 생성
 
-  <h3>5. Controller 폴더 생성</h3>
-    <h5>5-1. home, login 컨트롤러 생성 생성</h5>
-
+    5-1. home, login 컨트롤러 생성 생성
+    ```
     export const home = (req, res) => {
       res.render("index", { name: "John" }); //views 파일 안의 index.jsx 렌더링
     };
     export const login = (req, res) => {
       res.render("login", { name: "John" });
     };
-
+    ```
 
 
 *파일 구조
