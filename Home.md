@@ -109,9 +109,12 @@
 server 
 > └ Controller
 >> └ homeController.js
+
 > └ Router
 >>└ homeRouter.js
+
 > └ views
 >>└ index.jsx
+
 > └ server.js        
      
