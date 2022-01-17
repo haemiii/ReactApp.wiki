@@ -6,21 +6,21 @@
      npm init
 
   <h3>1. 설치</h4>
-  <h5>1-1. Express 설치</h5>
+    <h5>1-1. Express 설치</h5>
 
     npm install express
     
-  <h5>1-2. express-react-views 설치</h5>
+    <h5>1-2. express-react-views 설치</h5>
 
     npm install express-react-views
 
-   <h5>1-3. react, react-dom 설치</h5>
+     <h5>1-3. react, react-dom 설치</h5>
 
     npm install react react-dom
 
   <h3>2. server 설정</h4>
-  <h5>2-1. server폴더 생성 </h5>
-  <h5>2-2. server.js 생성 후 설정</h5>
+    <h5>2-1. server폴더 생성 </h5>
+    <h5>2-2. server.js 생성 후 설정</h5>
     
     import express from "express";
     
@@ -48,7 +48,7 @@
     const __filename = fileURLToPath(import.meta.url);
     const __dirname = path.dirname(__filename);
 
-   <h5>2-3. 오류 수정 후 server.js</h5>
+     <h5>2-3. 오류 수정 후 server.js</h5>
         
     import express from "express";
     import react_view from "express-react-views";
