@@ -72,10 +72,10 @@
 
     app.listen(PORT, () => console.log(`Hi! This is ${PORT} port!`));
 
-  <h3>3. views 폴더 생성(server 폴더 안)</h3>
+  <h3>3. views 폴더 생성</h3>
     <h5>3-1. index.jsx(react) 파일 생성(views 폴더 안)</h5>
 
-  <h3>4. Router 폴더 생성(server 폴더 안)</h3>
+  <h3>4. Router 폴더 생성</h3>
     <h5>4-1. / ,/login router 생성</h5>
 
     import express from "express";
@@ -88,7 +88,7 @@
     export default homeRouter;
 
 
-  <h3>5. Controller 폴더 생성(server 폴더 안)</h3>
+  <h3>5. Controller 폴더 생성</h3>
     <h5>5-1. home, login 컨트롤러 생성 생성</h5>
 
     export const home = (req, res) => {
